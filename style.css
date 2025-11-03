@@ -1,0 +1,256 @@
+
+*{
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+}
+/* Reset dasar */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #0f172a;
+  color: #f8fafc;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background: #1e293b;
+}
+
+header h1 {
+  font-size: 1.5rem;
+  color: #9cd3eb;   
+  text-shadow: 0 0 30px #6dbadb, 0 0 19px #18b5f8;
+}
+
+
+
+nav a {
+  color: #f8fafc;
+  text-decoration: none;
+  margin-left: 20px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #38bdf8;
+  color: lightskyblue;
+  font-style: italic;
+  
+}
+
+.hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 100px 20px;
+  text-align: center;
+}
+
+.hero img {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  border: 3px solid #38bdf8;
+  margin-bottom: 20px;
+  box-shadow: 0 0 10px #79caec, 0 0 20px #18b5f8;
+  transition: 0.7s;
+}
+
+.hero img:hover {
+  transform: scale(1.09);
+  background: rgb(25, 124, 170);
+  color: #2a6c88;
+}
+
+.hero h2 {
+  font-size: 2rem;
+  margin: 10px 0;
+  color: #38bdf8;
+}
+
+.hero p {
+  max-width: 600px;
+  line-height: 1.6;
+}
+
+h1{
+  color: #1f96c9;
+  margin-bottom: 20px;
+} 
+
+.about, .biodata, .contact, .portofolio {
+  padding: 180px 50px;
+  max-width: 1000px;
+  margin: auto;
+  scroll-margin-top: 90px;
+}
+
+/* h3 {
+  color: #38bdf8;
+  margin-bottom: 20px;
+} */
+
+.biodata .card {
+  background: #1e293b;
+  padding: 40px;
+  border-radius: 20px;
+  margin-bottom: 40px;
+  transition: 0.5s;
+}
+
+.biodata .card:hover {
+  transform: scale(1.05);
+  background: #334155;
+}
+
+.card div ul {
+  display: flex;
+  gap: 5px;
+  list-style: none;
+}
+
+
+.contact p {
+  margin: 10px 0;
+  height: 10px;
+}
+
+.contact a {
+  color: #38bdf8;
+  text-decoration: none;
+}
+
+.contact a:hover {
+  text-decoration: underline;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #1e293b;
+  margin-top: 40px;
+  font-size: 0.9rem;
+}
+
+
+.portofolio {
+  width: 80%;
+  margin: 50px auto;
+  scroll-behavior: smooth;
+}
+
+.portofolio h1 {
+  color: #1f96c9;
+  margin-bottom: 20px;
+}
+
+.box-portofolio {
+  background: linear-gradient(145deg, #001b3a, #0b2b55);
+  color: white;
+  border-radius: 20px;
+  padding: 20px;
+  width: 300px;
+  margin: 0 left;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.4);
+}
+
+.box-portofolio img {
+  margin: 10px auto;
+  width: 300px;
+  border-radius: 20px;
+  
+}
+
+.box-portofolio p {
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+
+.box-portofolio:hover{
+  transform: scale(1.05);
+  background: linear-gradient(145deg, #001b3a, #0b2b55);
+  transition: 0.5S;
+}
+
+
+.Video{
+  width: 80%;
+  margin: 50px auto;
+  scroll-behavior: smooth;
+}
+
+.box-video{
+  margin: 1px;
+  width: 50px;
+  border-radius: 40px;
+}
+
+.box-video:hover {
+  transform: scale(1.05);
+ background: transparent;
+  transition: 0.5S;
+}
+
+@media (max-width: 480px) {
+  header {
+    padding: 15px 15px;
+  }
+  header h1 {
+    font-size: 1rem;
+  }
+  
+  .hero {
+    padding: 30px 15px;
+  }
+  
+  .hero img {
+    width: 100px;
+    height: 100px;
+  }
+  
+  .hero h2 {
+    font-size: 1.2rem;
+  }
+  .hero p {
+    font-size: 0.8rem;
+  }
+  
+  .about, .biodata, .contact, .portofolio {
+    padding: 80px 15px;
+  }
+  
+  .biodata .card {
+    padding: 15px;
+    border-radius: 10px;
+  }
+  
+  .portofolio h1, h1 {
+    font-size: 1.5rem;
+  }
+  
+  .box-portofolio {
+    padding: 15px;
+  }
+  .box-portofolio p {
+    font-size: 0.9rem;
+  }
+  
+  .Video h1 {
+    font-size: 1.5rem;
+  }
+  
+  .contact p {
+    font-size: 0.9rem;
+  }
+  
+  footer {
+    font-size: 0.7rem;
+  }
+}
